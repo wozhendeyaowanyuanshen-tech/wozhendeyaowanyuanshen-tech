@@ -9,6 +9,12 @@
 
 重构重点：去掉数据库与认证样板，把“单节点图”改成 **Plan → Act → Reflect → Respond** 四节点带条件边循环，并补上可直接测试的 HTTP 接口。
 
+## 核心功能
+
+- **四节点 Agent 流程**：Plan 拆解任务、Act 调用工具、Reflect 自检、Respond 输出结构化结果
+- **有界反射循环**：用 `max_iterations` 限制修订次数，避免无限循环
+- **服务化接口**：FastAPI 暴露 `/v1/agents/run` 与 `/health`，附带可运行的最小测试
+
 ## 架构
 
 ```
