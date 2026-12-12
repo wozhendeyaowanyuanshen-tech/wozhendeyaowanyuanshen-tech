@@ -15,9 +15,9 @@
 ## 👋 关于我
 
 - 🎯 **方向**：Agent 开发——把大模型变成可编排、可观测、可部署的服务。
-- 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、Milvus 向量检索、MySQL 持久化、MCP 工具接入与反射循环。
+- 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、Milvus 向量检索、MySQL 持久化、MCP 工具接入、Prompt 工程与模型评测。
 - 🛠️ **工作方式**：先画状态图，再写节点，最后补评测；拒绝“只有 prompt 没有架构”的 demo。
-- 🧰 **技能**：Python、LangChain、LangGraph、FastAPI、RAG、Milvus、MySQL —— 从向量检索与持久化，到图编排，再到服务化部署。
+- 🧰 **技能**：Python、Java、LangChain、LangGraph、FastAPI、RAG、Milvus、MySQL、Redis、Docker、Linux、Git、MCP、Prompt 工程 —— 从检索与持久化，到图编排、服务化与容器部署。
 - 📦 **在造**：[agent-forge/](./agent-forge) —— 由两个 MIT 项目魔改而来的 Agent 脚手架，位于本仓库子目录。
 
 <br />
@@ -26,15 +26,21 @@
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
   <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge" alt="LangGraph" />
   <img src="https://img.shields.io/badge/RAG-retrieval%20%2B%20grounding-4B5563?style=for-the-badge" alt="RAG" />
   <img src="https://img.shields.io/badge/Milvus-01A2E8?style=for-the-badge" alt="Milvus" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/MCP-tool%20protocol-7C3AED?style=for-the-badge" alt="MCP" />
   <img src="https://img.shields.io/badge/FastAPI-009485?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
   <img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge" alt="uv" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 <br />
@@ -52,6 +58,15 @@ flowchart LR
 ```
 
 > 核心原则：**状态显式、边可控、循环有上限**。这三点决定一个 Agent 是玩具还是服务。
+
+<br />
+
+## 🧭 当前关注
+
+- 🧪 **评测与可观测**：LangSmith / Langfuse、轨迹追踪、Token 成本与准确率分析
+- 🧩 **工具协议**：MCP 工具封装、Skill 复用、Function Calling 稳定性
+- 🗄️ **检索与持久化**：Milvus 混合检索 + MySQL 元数据 + Redis 缓存
+- ☕ **工程化**：Docker 容器化、Linux / CI、Python 主栈 + Java 服务集成
 
 <br />
 
