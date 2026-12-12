@@ -72,11 +72,11 @@ flowchart LR
 
 ## 📦 精选项目
 
-| 项目 | 说明 |
+| 项目 | 核心功能 |
 | --- | --- |
-| [智能体工坊/](./智能体工坊) | LangGraph 图编排 + FastAPI 服务层，带反射循环与最小可跑测试 |
-| [智能医药查询系统/](./智能医药查询系统) | LangGraph 多步检索核对 + FastAPI，覆盖药品、相互作用与循证引用 |
-| [通用 Agent 服务模板/](./通用Agent服务模板) | LangGraph 状态机 + FastAPI 异步接口，预留 MCP 与观测接入 |
+| [智能体工坊/](./智能体工坊) | 四节点 Agent 流程（规划→执行→自检→输出）+ 有界反射循环 + FastAPI 接口，附可跑测试 |
+| [智能医药查询系统/](./智能医药查询系统) | 药品信息查询、多药相互作用核对、循证用药推荐（LangGraph 多步检索 + FastAPI） |
+| [通用 Agent 服务模板/](./通用Agent服务模板) | LangGraph 状态机 + FastAPI 服务接口，预留 MCP 工具与观测埋点，作为新项目起点 |
 
 <a href="./智能体工坊">
   <img src="https://img.shields.io/badge/智能体工坊-view%20source-7C3AED?style=for-the-badge" alt="智能体工坊" />
