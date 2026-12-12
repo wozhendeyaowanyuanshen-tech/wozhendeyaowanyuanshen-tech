@@ -18,7 +18,7 @@
 - 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、Milvus 向量检索、MySQL 持久化、MCP 工具接入、Prompt 工程与模型评测。
 - 🛠️ **工作方式**：先画状态图，再写节点，最后补评测；拒绝“只有 prompt 没有架构”的 demo。
 - 🧰 **技能**：Python、Java、LangChain、LangGraph、FastAPI、RAG、Milvus、MySQL、Redis、Docker、Linux、Git、MCP、Prompt 工程 —— 从检索与持久化，到图编排、服务化与容器部署。
-- 📦 **在造**：[agent-forge/](./agent-forge) —— 基于两个 MIT 开源项目二次构建的 Agent 工程脚手架，位于本仓库子目录。
+- 📦 **在造**：[智能体工坊/](./智能体工坊) —— 基于两个 MIT 开源项目二次构建的 Agent 工程脚手架，位于本仓库子目录。
 
 <br />
 
@@ -74,12 +74,12 @@ flowchart LR
 
 | 项目 | 说明 |
 | --- | --- |
-| [agent-forge/](./agent-forge) | LangGraph 图编排 + FastAPI 服务层，带反射循环与最小可跑测试 |
-| [medical-query-agent/](./medical-query-agent) | 智能医药查询系统：LangGraph 多步检索核对 + FastAPI，覆盖药品、相互作用与循证引用 |
-| [agent-service-template/](./agent-service-template) | 通用 Agent 服务模板：LangGraph 状态机 + FastAPI 异步接口，预留 MCP 与观测接入 |
+| [智能体工坊/](./智能体工坊) | LangGraph 图编排 + FastAPI 服务层，带反射循环与最小可跑测试 |
+| [智能医药查询系统/](./智能医药查询系统) | LangGraph 多步检索核对 + FastAPI，覆盖药品、相互作用与循证引用 |
+| [通用 Agent 服务模板/](./通用Agent服务模板) | LangGraph 状态机 + FastAPI 异步接口，预留 MCP 与观测接入 |
 
-<a href="./agent-forge">
-  <img src="https://img.shields.io/badge/agent--forge-view%20source-7C3AED?style=for-the-badge" alt="agent-forge" />
+<a href="./智能体工坊">
+  <img src="https://img.shields.io/badge/智能体工坊-view%20source-7C3AED?style=for-the-badge" alt="智能体工坊" />
 </a>
 
 <br />
