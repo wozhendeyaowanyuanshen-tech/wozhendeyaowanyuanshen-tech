@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Single-repository publisher: profile README at root, agent-forge/ subdirectory.
+# 发布脚本：克隆主页仓库，复制本目录内容并提交推送到 GitHub。
+# 用法：配置 gh 登录后，在仓库根目录执行 bash 发布脚本/publish.sh
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
