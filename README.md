@@ -72,9 +72,11 @@ flowchart LR
 
 ## 📦 精选项目
 
-| 仓库 | 说明 |
+| 项目 | 说明 |
 | --- | --- |
-| [agent-forge/](./agent-forge) | LangGraph 图编排 + FastAPI 服务层，带反射循环与最小可跑测试（本仓库子目录） |
+| [agent-forge/](./agent-forge) | LangGraph 图编排 + FastAPI 服务层，带反射循环与最小可跑测试 |
+| [medical-query-agent/](./medical-query-agent) | 智能医药查询系统：LangGraph 多步检索核对 + FastAPI，覆盖药品、相互作用与循证引用 |
+| [agent-service-template/](./agent-service-template) | 通用 Agent 服务模板：LangGraph 状态机 + FastAPI 异步接口，预留 MCP 与观测接入 |
 
 <a href="./agent-forge">
   <img src="https://img.shields.io/badge/agent--forge-view%20source-7C3AED?style=for-the-badge" alt="agent-forge" />
