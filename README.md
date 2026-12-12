@@ -18,7 +18,7 @@
 - 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、Milvus 向量检索、MySQL 持久化、MCP 工具接入、Prompt 工程与模型评测。
 - 🛠️ **工作方式**：先画状态图，再写节点，最后补评测；拒绝“只有 prompt 没有架构”的 demo。
 - 🧰 **技能**：Python、Java、LangChain、LangGraph、FastAPI、RAG、Milvus、MySQL、Redis、Docker、Linux、Git、MCP、Prompt 工程 —— 从检索与持久化，到图编排、服务化与容器部署。
-- 📦 **在造**：[agent-forge/](./agent-forge) —— 由两个 MIT 项目魔改而来的 Agent 脚手架，位于本仓库子目录。
+- 📦 **在造**：[agent-forge/](./agent-forge) —— 基于两个 MIT 开源项目二次构建的 Agent 工程脚手架，位于本仓库子目录。
 
 <br />
 

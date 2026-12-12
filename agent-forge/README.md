@@ -2,12 +2,12 @@
 
 一个面向 Agent 开发的最小可用脚手架：**LangGraph 负责图编排与反射循环，FastAPI 负责服务化暴露**。
 
-本项目是以下两个 MIT 许可项目的魔改合并，保留原作者署名与许可证：
+本项目参考并重构了以下两个 MIT 许可的开源项目，保留原作者署名与许可证：
 
 - [langchain-ai/new-langgraph-project](https://github.com/langchain-ai/new-langgraph-project) — 提供 `StateGraph` 单节点模板与工程结构（MIT, Copyright 2024 LangChain）。
 - [rafsaf/minimal-fastapi-postgres-template](https://github.com/rafsaf/minimal-fastapi-postgres-template) — 提供 FastAPI 入口、lifespan、CORS / TrustedHost 中间件的组织方式（MIT, Copyright 2021 rafsaf）。
 
-魔改点：去掉数据库与认证样板，把“单节点图”改成 **Plan → Act → Reflect → Respond** 四节点带条件边循环，并补上可直接测试的 HTTP 接口。
+重构重点：去掉数据库与认证样板，把“单节点图”改成 **Plan → Act → Reflect → Respond** 四节点带条件边循环，并补上可直接测试的 HTTP 接口。
 
 ## 架构
 
