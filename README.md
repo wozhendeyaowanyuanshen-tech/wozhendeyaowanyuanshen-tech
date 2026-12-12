@@ -18,7 +18,6 @@
 - 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、Milvus 向量检索、MySQL 持久化、MCP 工具接入、Prompt 工程与模型评测。
 - 🛠️ **工作方式**：先画状态图，再写节点，最后补评测；拒绝“只有 prompt 没有架构”的 demo。
 - 🧰 **技能**：Python、Java、LangChain、LangGraph、FastAPI、RAG、Milvus、MySQL、Redis、Docker、Linux、Git、MCP、Prompt 工程 —— 从检索与持久化，到图编排、服务化与容器部署。
-- 📦 **在造**：[智能体工坊/](./智能体工坊) —— 基于两个 MIT 开源项目二次构建的 Agent 工程脚手架，位于本仓库子目录。
 
 <br />
 
@@ -67,20 +66,6 @@ flowchart LR
 - 🧩 **工具协议**：MCP 工具封装、Skill 复用、Function Calling 稳定性
 - 🗄️ **检索与持久化**：Milvus 混合检索 + MySQL 元数据 + Redis 缓存
 - ☕ **工程化**：Docker 容器化、Linux / CI、Python 主栈 + Java 服务集成
-
-<br />
-
-## 📦 精选项目
-
-| 项目 | 核心功能 |
-| --- | --- |
-| [智能体工坊/](./智能体工坊) | 四节点 Agent 流程（规划→执行→自检→输出）+ 有界反射循环 + FastAPI 接口，附可跑测试 |
-| [智能医药查询系统/](./智能医药查询系统) | 药品信息查询、多药相互作用核对、循证用药推荐（LangGraph 多步检索 + FastAPI） |
-| [通用 Agent 服务模板/](./通用Agent服务模板) | LangGraph 状态机 + FastAPI 服务接口，预留 MCP 工具与观测埋点，作为新项目起点 |
-
-<a href="./智能体工坊">
-  <img src="https://img.shields.io/badge/智能体工坊-view%20source-7C3AED?style=for-the-badge" alt="智能体工坊" />
-</a>
 
 <br />
 
