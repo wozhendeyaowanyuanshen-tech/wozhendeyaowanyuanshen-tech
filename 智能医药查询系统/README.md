@@ -16,8 +16,25 @@
 2. **相互作用核对**：多药联用的配伍禁忌与相互作用风险校验
 3. **循证用药推荐**：从疾病到候选用药，逐条附带证据来源引用
 
-## 状态
+## 本地运行
 
-项目中，目录内文档先行；代码与数据导入脚本后续补充。
+```bash
+pip install -r requirements.txt
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+浏览器打开 `http://127.0.0.1:8000` 即可使用中文查询界面；`POST /api/query` 提供 JSON 接口。
+
+无需外部 API Key：内置演示知识库存放于 `app/knowledge.py`，覆盖 7 种药品与 4 组相互作用。
+
+## 代码结构
+
+```
+app/
+  knowledge.py   # 内置药品与相互作用数据（对应 Milvus/MySQL 位置）
+  graph.py       # LangGraph 四步查询图：Plan→Retrieve→Verify→Answer
+  main.py        # FastAPI 服务与页面入口
+static/index.html # 中文查询界面
+```
 
 > 医疗数据仅用于技术演示，不构成诊疗建议。
