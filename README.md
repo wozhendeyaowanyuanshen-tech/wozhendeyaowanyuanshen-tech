@@ -8,8 +8,6 @@
   <img src="https://img.shields.io/badge/FastAPI-service%20layer-009485?style=for-the-badge" alt="fastapi" />
 </p>
 
-<sub>模板来源：[Awesome GitHub Profile Readmes](https://github.com/abhisheknaiidu/awesome-github-profile-readme) → [Dynamic Realtime / Anurag Hazra](https://github.com/anuraghazra/anuraghazra)，结构保留，内容全部替换为 Agent 开发方向。</sub>
-
 </div>
 
 <br />
