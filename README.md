@@ -15,9 +15,9 @@
 ## 👋 关于我
 
 - 🎯 **方向**：Agent 开发——把大模型变成可编排、可观测、可部署的服务。
-- 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、MCP 工具接入、长短期记忆与反射循环。
+- 🧩 **当前重点**：LangGraph 状态机、FastAPI 服务化、Milvus 向量检索、MySQL 持久化、MCP 工具接入与反射循环。
 - 🛠️ **工作方式**：先画状态图，再写节点，最后补评测；拒绝“只有 prompt 没有架构”的 demo。
-- 🧰 **技能**：Python、LangChain、RAG —— 从检索与增强生成，到图编排，再到服务化部署。
+- 🧰 **技能**：Python、LangChain、LangGraph、FastAPI、RAG、Milvus、MySQL —— 从向量检索与持久化，到图编排，再到服务化部署。
 - 📦 **在造**：[agent-forge/](./agent-forge) —— 由两个 MIT 项目魔改而来的 Agent 脚手架，位于本仓库子目录。
 
 <br />
@@ -27,9 +27,11 @@
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
-  <img src="https://img.shields.io/badge/RAG-retrieval%20%2B%20grounding-4B5563?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/FastAPI-009485?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/LangGraph-111827?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-retrieval%20%2B%20grounding-4B5563?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Milvus-01A2E8?style=for-the-badge" alt="Milvus" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/FastAPI-009485?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
   <img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge" alt="uv" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
